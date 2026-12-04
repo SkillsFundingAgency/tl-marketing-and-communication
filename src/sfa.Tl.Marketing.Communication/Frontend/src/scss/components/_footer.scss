@@ -62,6 +62,16 @@ $listgutter: 30px;
         }
     }
 
+    .tl-footer--resources {
+        ul {
+            justify-content: flex-end;
+
+            li {
+                padding-right: 0;
+            }
+        }
+    }
+
     .tl-footer--social {
         border: none;
         padding: 0 10px;
